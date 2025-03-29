@@ -1,8 +1,8 @@
-**Privacy Policy for File Extension Rename On Upload Chrome Extension**
+**Privacy Policy for Rename File Extension on Upload Chrome Extension**
 
 **Effective Date:** March 28, 2025
 
-Thank you for using File Extension Rename On Upload (the "Extension"), developed by Jamison Moore. This Privacy Policy explains how the Extension handles information. We are committed to protecting your privacy.
+Thank you for using Rename File Extension on Upload (the "Extension"), developed by Jamison Moore. This Privacy Policy explains how the Extension handles information. We are committed to protecting your privacy.
 
 **1. Purpose of the Extension**
 
@@ -10,7 +10,7 @@ The Extension is designed to help users upload files that have specific non-stan
 
 **2. Information We Collect and How We Use It**
 
-File Extension Rename On Upload is designed with user privacy as a priority.
+Rename File Extension on Upload is designed with user privacy as a priority.
 
 *   **User Configuration Settings:** We collect and store the following settings, which you configure via the Extension's options page:
     *   The list of file extensions you want to be renamed to `.txt`.
