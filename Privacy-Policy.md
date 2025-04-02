@@ -15,7 +15,6 @@ Rename File Extension on Upload is designed with user privacy as a priority.
 *   **User Configuration Settings:** We collect and store the following settings, which you configure via the Extension's options page:
     *   The list of file extensions you want to be renamed to `.txt`.
     *   The state of the toggle option ("Rename ALL selected files").
-    *   *[Self-correction: Removed mention of storing site list from config, as it's less critical now]*
     *   **How it's stored:** These settings are stored locally on your computer using the `chrome.storage.sync` API provided by Google Chrome. If you are signed into Chrome, these settings may be synchronized across your devices by Chrome, but they are **not** transmitted to the developer (Jamison Moore) or any third-party servers.
     *   **Purpose:** This information is used *solely* to control the functionality of the Extension according to your preferences – determining which files get renamed when the extension is active on an approved site.
 
